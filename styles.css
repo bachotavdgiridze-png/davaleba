@@ -1,0 +1,60 @@
+body {
+    background-color:#EAE6DF
+}
+
+
+
+
+
+
+nav {
+    display: flex;
+    gap: 15px;
+}
+
+a {
+    text-decoration: none;
+    color: rgb(161, 72, 72);
+    transition: color 1s ease;
+}
+
+a:hover {
+    color: #4A4A4A;
+}
+
+#highlight {
+    background-color:#e5c3c3;
+}
+
+
+.button-link {
+ display: block;
+ border: 1px solid rgb(161, 72, 72);
+ border-radius: 5px;
+ transition: background-color 1s ease;
+ width: fit-content;
+}
+
+.button-link:hover {
+ background-color: rgb(228, 156, 156);
+}
+
+h1 {
+    text-align: center;
+
+}
+
+.idk {
+    text-align: center;
+}
+
+.subtitle {
+    text-align: center;
+}
+
+
+.box-images {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+}
